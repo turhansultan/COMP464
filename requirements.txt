@@ -1,0 +1,15 @@
+# requirements.txt
+# Add your Python dependencies here
+
+requests
+streamlit
+streamlit-webrtc
+pydub
+numpy
+scipy
+torch
+torchaudio
+scikit-learn
+pandas
+matplotlib
+seaborn
